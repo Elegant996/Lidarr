@@ -13,6 +13,6 @@ docker pull ghcr.io/elegant996/lidarr:master
 
 For `develop` branch pre-releases use:
 ```
-docker pull ghcr.io/elegant996/lidarr:3.2.1.5196
+docker pull ghcr.io/elegant996/lidarr:4.0.0.5292
 docker pull ghcr.io/elegant996/lidarr:develop
 ```
